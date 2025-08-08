@@ -1,0 +1,14 @@
+# Ignorar binarios y archivos temporales
+/bin/
+/obj/
+*.log
+*.tmp
+
+# Ignorar dependencias de NuGet
+/packages/
+**/bin/
+**/obj/
+
+# Ignorar archivos de Visual Studio
+*.user
+*.vs/
